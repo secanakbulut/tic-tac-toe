@@ -22,9 +22,20 @@
     <div class="cell" data-i="6"></div>
     <div class="cell" data-i="7"></div>
     <div class="cell" data-i="8"></div>
+    <svg class="winline" id="winline" viewBox="0 0 300 300">
+      <line id="winsegment" x1="0" y1="0" x2="0" y2="0" />
+    </svg>
   </div>
 
   <button id="resetBtn">new round</button>
+
+  <div class="tally">
+    <p>X wins: <span id="xWins">0</span></p>
+    <p>O wins: <span id="oWins">0</span></p>
+    <p>draws: <span id="draws">0</span></p>
+  </div>
+
+  <p class="note">two players, same keyboard. no AI here.</p>
 </div>
 
 <script src="script.js"></script>

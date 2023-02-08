@@ -27,6 +27,7 @@ h1 {
 }
 
 .board {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(3, 100px);
   grid-template-rows: repeat(3, 100px);
@@ -58,6 +59,34 @@ h1 {
   cursor: default;
 }
 
+.cell.x { color: #4a90c2; }
+.cell.o { color: #c25c4a; }
+
+.winline {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 300px;
+  height: 300px;
+  pointer-events: none;
+}
+
+.winline line {
+  stroke: #2a8a3e;
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-dasharray: 400;
+  stroke-dashoffset: 400;
+}
+
+.winline.show line {
+  animation: drawline 0.45s ease-out forwards;
+}
+
+@keyframes drawline {
+  to { stroke-dashoffset: 0; }
+}
+
 button {
   background: #4a90c2;
   color: white;
@@ -71,4 +100,21 @@ button {
 
 button:hover {
   background: #3a7ba0;
+}
+
+.tally {
+  margin-top: 20px;
+  text-align: left;
+  padding: 0 30px;
+}
+
+.tally p {
+  margin: 4px 0;
+  color: #444;
+}
+
+.note {
+  font-size: 12px;
+  color: #888;
+  margin-top: 20px;
 }
