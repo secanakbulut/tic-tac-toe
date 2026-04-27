@@ -1,5 +1,10 @@
 # tic-tac-toe
 
+<p align="center">
+  <img src="docs/screenshot.png" width="48%"/>
+  <img src="docs/screenshot-2.png" width="48%"/>
+</p>
+
 two-player tic tac toe i put together one weekend. X starts, take turns, the winning row gets a green line drawn through it. a tally at the bottom keeps score across rounds.
 
 no AI in this one, you need a friend (or two browser tabs). maybe later.
